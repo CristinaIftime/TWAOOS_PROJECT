@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 72" role="img" aria-labelledby="title">
+  <title id="title">Universitatea Stefan cel Mare din Suceava</title>
+  <rect width="86" height="72" rx="12" fill="#ffffff"/>
+  <path d="M6 13 18 8l14 31-12-5Z" fill="#72bbe8"/>
+  <path d="M24 7 37 2l8 38-13-2Z" fill="#2456b8"/>
+  <path d="M43 4 55 2 49 40h-12Z" fill="#0d3e9a"/>
+  <path d="M62 7 78 12 63 35l-12 5Z" fill="#72bbe8"/>
+  <path d="M18 39v20H7V27l11 12Z" fill="#315bb6"/>
+  <path d="M25 42h10v8c0 5 3 8 8 8s8-3 8-8v-8h10v8c0 12-7 19-18 19s-18-7-18-19Z" fill="#0d3e9a"/>
+  <path d="M61 39h17v9H66v7h10v9H61Z" fill="#315bb6"/>
+  <path d="M36 40 21 8l20 25 2 13Z" fill="#0b3f9d"/>
+  <path d="M49 40 65 8 45 33l-2 13Z" fill="#0b3f9d"/>
+</svg>
